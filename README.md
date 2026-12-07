@@ -1,8 +1,8 @@
 # DS4Bio Term Project
 
-this git contains data and analysis files for this assignment and project
+this git contains data and sandbox files as well as this README
 
-contains data and analysis scripts used for data analysis
+made as practice for using Git and Github
 
 #Progress on project
 
